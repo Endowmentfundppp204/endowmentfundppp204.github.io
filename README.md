@@ -11,4 +11,4 @@ I can update the news section separately if an achievement deserves a news entry
 I will add a phote which can be replaced when replaceing portrait.jpg to change the photo. CSS controls appearance only.
 
 ## Research-led profile
-The homepage and research section foreground scientific curiosity. Edit the Questions that drive my curiosity section as your interests evolve; these questions describe interests, not claims of completed research.
+The homepage and research section highlight scientific curiosity. I added questions that drive my curiosity as my interests evolve; these questions describe interests, not claims of completed research.
